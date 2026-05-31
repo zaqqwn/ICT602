@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F5F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/imgTopIcon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_petrol_app"
+            android:contentDescription="Application Icon"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/txtAppTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Smart Petrol Cost Calculator"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#111827"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate petrol cost with BUDI MADANI rebate"
+            android:textSize="14sp"
+            android:textColor="#6B7280"
+            android:gravity="center"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Navigation Menu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="18dp">
+
+            <Button
+                android:id="@+id/btnHome"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Home" />
+
+            <Button
+                android:id="@+id/btnAbout"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="About"
+                android:layout_marginStart="10dp" />
+        </LinearLayout>
+
+        <!-- Home Card -->
+        <LinearLayout
+            android:id="@+id/homeSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:elevation="4dp"
+            android:padding="20dp"
+            tools:visibility="visible">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Petrol Details"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#111827"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enter your petrol information below."
+                android:textSize="14sp"
+                android:textColor="#6B7280"
+                android:paddingBottom="16dp" />
+
+            <!-- Petrol Type -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Petrol Type"
+                android:textStyle="bold"
+                android:textColor="#374151"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_input"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginBottom="14dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_fuel"
+                    android:contentDescription="Fuel Icon" />
+
+                <Spinner
+                    android:id="@+id/spinnerPetrolType"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp" />
+            </LinearLayout>
+
+            <!-- Petrol Price -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Petrol Price per Liter (RM)"
+                android:textStyle="bold"
+                android:textColor="#374151"
+                android:layout_marginBottom="6dp" />
+
+            <EditText
+                android:id="@+id/edtPetrolPrice"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:drawableStart="@drawable/ic_money"
+                android:drawablePadding="10dp"
+                android:hint="Example: 4.27"
+                android:inputType="numberDecimal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textColor="#111827"
+                android:textColorHint="#9CA3AF"
+                android:layout_marginBottom="14dp" />
+
+            <!-- Fuel Usage -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fuel Usage (Liters)"
+                android:textStyle="bold"
+                android:textColor="#374151"
+                android:layout_marginBottom="6dp" />
+
+            <EditText
+                android:id="@+id/edtFuelUsage"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:drawableStart="@drawable/ic_liter"
+                android:drawablePadding="10dp"
+                android:hint="Example: 40"
+                android:inputType="numberDecimal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textColor="#111827"
+                android:textColorHint="#9CA3AF"
+                android:layout_marginBottom="14dp" />
+
+            <!-- Eligibility -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BUDI MADANI Eligible?"
+                android:textStyle="bold"
+                android:textColor="#374151"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_input"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginBottom="18dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_check"
+                    android:contentDescription="Eligibility Icon" />
+
+                <Spinner
+                    android:id="@+id/spinnerEligibility"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnCalculate"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Calculate" />
+
+            <Button
+                android:id="@+id/btnClear"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Clear"
+                android:layout_marginTop="8dp" />
+
+            <!-- Result Box -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_resultbox"
+                android:padding="16dp"
+                android:layout_marginTop="20dp">
+
+                <TextView
+                    android:id="@+id/txtResultTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Calculation Result"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#111827"
+                    android:paddingBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/txtTotalCost"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Total Petrol Cost: RM0.00"
+                    android:textSize="16sp"
+                    android:textColor="#1F2937"
+                    android:paddingBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/txtBudiRebate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="BUDI Rebate: RM0.00"
+                    android:textSize="16sp"
+                    android:textColor="#1F2937"
+                    android:paddingBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/txtTotalSaving"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Total Saving: RM0.00"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#111827"
+                    android:paddingBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/txtNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="14sp"
+                    android:textColor="#6B7280"
+                    android:paddingTop="8dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- About Card -->
+        <LinearLayout
+            android:id="@+id/aboutSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:elevation="4dp"
+            android:padding="20dp"
+            android:visibility="gone"
+            tools:visibility="visible"
+            android:layout_marginTop="16dp">
+
+            <ImageView
+                android:id="@+id/imgAppIcon"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:src="@drawable/ic_petrol_app"
+                android:layout_gravity="center"
+                android:contentDescription="Application Icon"
+                android:layout_marginBottom="14dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="About This App"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#111827"
+                android:gravity="center"
+                android:paddingBottom="6dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Smart Petrol Cost Calculator helps users estimate petrol costs and BUDI MADANI rebate amount."
+                android:textSize="14sp"
+                android:textColor="#6B7280"
+                android:gravity="center"
+                android:paddingBottom="18dp" />
+
+            <TextView
+                android:id="@+id/txtAuthorInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Name: Muhammad Zaqwan Bin Mohamad Hussen\nMatric No: 2025140555\nCourse: CS266 - Information System Engineering"
+                android:textSize="16sp"
+                android:textColor="#1F2937"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="14dp" />
+
+            <TextView
+                android:id="@+id/txtCopyright"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="© 2026 Smart Petrol Cost Calculator. All rights reserved."
+                android:textSize="15sp"
+                android:textColor="#1F2937"
+                android:paddingBottom="14dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="GitHub Repository"
+                android:textStyle="bold"
+                android:textColor="#374151"
+                android:paddingBottom="6dp" />
+
+            <TextView
+                android:id="@+id/txtGithubUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="https://github.com/zaqqwn/ICT602"
+                android:textSize="15sp"
+                android:textColor="#2563EB"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="12dp"
+                android:background="@drawable/bg_input" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
