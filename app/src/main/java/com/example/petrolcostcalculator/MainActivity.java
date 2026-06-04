@@ -173,12 +173,6 @@ public class MainActivity extends Activity {
             budiRebate = fuelUsage * BUDI_SUBSIDY_RATE;
         }
 
-        /*
-         The assignment sample uses:
-         Total Saving = Total Petrol Cost - BUDI Rebate
-
-         This value is also the final payable amount after rebate.
-        */
         double totalSaving = totalPetrolCost - budiRebate;
         double finalPayableAmount = totalPetrolCost - budiRebate;
 
